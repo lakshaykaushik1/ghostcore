@@ -1,0 +1,14 @@
+name: GhostCore
+version: 0.1.0
+main: io.github.yourname.ghostcore.GhostCorePlugin
+api-version: '1.21'
+description: Starter SMP utility plugin for Paper servers.
+commands:
+  ping:
+    description: Check plugin responsiveness
+    usage: /ping
+    permission: ghostcore.ping
+permissions:
+  ghostcore.ping:
+    description: Allows using the /ping command
+    default: true

@@ -1,0 +1,3 @@
+# GhostCore Configuration
+welcome-message: "<gold>Welcome, <player>!</gold>"
+ping-response: "<green>Pong! GhostCore is running.</green>"
